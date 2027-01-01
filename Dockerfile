@@ -17,7 +17,7 @@
 # вкомпилированные. Видеотрафик через сервер не идёт, и образ намеренно
 # крошечный.
 
-FROM alpine:3.24
+FROM alpine:3.25
 # Системный пользователь без пароля и шелла; wget для HEALTHCHECK уже в busybox.
 RUN adduser -S -H -u 10001 yeruverse
 WORKDIR /app
